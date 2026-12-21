@@ -1,5 +1,5 @@
 # QuestSystem
 
-## Лицензия
+## License
 
-MIT — см. [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
